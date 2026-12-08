@@ -1,0 +1,26 @@
+{
+ "version": 1,
+ "repo_root": "/Users/vincent/workspace/16_AI/pi",
+ "output_dir_rel": "docs/sourceReader",
+ "output_dir_abs": "/Users/vincent/workspace/16_AI/pi/docs/sourceReader",
+ "overall_status": "completed",
+ "current_file": "11-函数级解析-支撑包.md",
+ "current_phase": "completed",
+ "last_completed_file": "11-函数级解析-支撑包.md",
+ "completed_files": [
+  "00-阅读指南与文档地图.md",
+  "01-系统骨架.md",
+  "02-真实最小案例.md",
+  "03-主链路拆解-启动与配置.md",
+  "04-会话与运行时.md",
+  "05-消息与上下文.md",
+  "06-工具系统.md",
+  "07-扩展系统.md",
+  "08-模型与提供方.md",
+  "09-会话持久化与分支.md",
+  "10-函数级解析-tui包.md",
+  "11-包级总览-支撑包.md"
+ ],
+ "notes": "12 篇全部完成；全库验证 1062 引用 0 硬失败；内容红线标记仅 00(未确认信息 3 条)+02(待运行验证 1 条) 合法存在",
+ "phase": "completed"
+}
